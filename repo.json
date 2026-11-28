@@ -3,7 +3,7 @@
     "Author": "Kratos",
     "Name": "MitigationAssistant",
     "InternalName": "MitigationAssistant",
-    "AssemblyVersion": "1.1.0.0",
+    "AssemblyVersion": "1.2.0.0",
     "Description": "Tracks Mitigation usage and analyzes combat data and visualizes it",
     "ApplicableVersion": "any",
     "Tags": [
@@ -20,11 +20,12 @@
     "LoadPriority": 0,
     "Punchline": "I'll write this later - bet I'll forget",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.1.0/MitigationAssistant-1.1.0.zip",
-    "DownloadLinkUpdate": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.1.0/MitigationAssistant-1.1.0.zip",
-    "DownloadLinkTesting": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.1.0/MitigationAssistant-1.1.0.zip",
+    "DownloadLinkInstall": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.2.0/MitigationAssistant-1.2.0.zip",
+    "DownloadLinkUpdate": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.2.0/MitigationAssistant-1.2.0.zip",
+    "DownloadLinkTesting": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.2.0/MitigationAssistant-1.2.0.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1795859257
+    "LastUpdate": 1795884019,
+    "Changelog": "1.2.0\n\n* Implemented Feedback from Sun\n   * Cooldown tracking display updated to list how long a Ability had been available, and by how much usages would shift when adding it\n   * Pull selection reworked\n   * Position Timeline to highlight Downtime sections of fights\n* Death Wall is now displayed\n* Debuff Pins for the Position Timeline have been reworked and are also displayed in tooltips\n* All players are now shown in the Attack Timeline even if they havent been hit (can be set to hidden in the Settings to restore the old behavior)"
   }
 ]
