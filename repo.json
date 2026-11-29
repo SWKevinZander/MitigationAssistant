@@ -3,7 +3,7 @@
     "Author": "Kratos",
     "Name": "MitigationAssistant",
     "InternalName": "MitigationAssistant",
-    "AssemblyVersion": "1.3.2.0",
+    "AssemblyVersion": "1.3.3.0",
     "Description": "Tracks Mitigation usage and analyzes combat data and visualizes it",
     "ApplicableVersion": "any",
     "Tags": [
@@ -20,12 +20,12 @@
     "LoadPriority": 0,
     "Punchline": "I'll write this later - bet I'll forget",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.3.2/MitigationAssistant-1.3.2.zip",
-    "DownloadLinkUpdate": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.3.2/MitigationAssistant-1.3.2.zip",
-    "DownloadLinkTesting": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.3.2/MitigationAssistant-1.3.2.zip",
+    "DownloadLinkInstall": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.3.3/MitigationAssistant-1.3.3.zip",
+    "DownloadLinkUpdate": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.3.3/MitigationAssistant-1.3.3.zip",
+    "DownloadLinkTesting": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.3.3/MitigationAssistant-1.3.3.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1795993086,
-    "Changelog": "1.3.2\n\nadded missing Abilities for Previews"
+    "LastUpdate": 1795994579,
+    "Changelog": "1.3.3\n\nBarrier calculations updated"
   }
 ]
