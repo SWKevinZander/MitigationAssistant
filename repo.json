@@ -3,7 +3,7 @@
     "Author": "Kratos",
     "Name": "MitigationAssistant",
     "InternalName": "MitigationAssistant",
-    "AssemblyVersion": "1.4.0.0",
+    "AssemblyVersion": "1.5.0.0",
     "Description": "Tracks Mitigation usage and analyzes combat data and visualizes it",
     "ApplicableVersion": "any",
     "Tags": [
@@ -20,12 +20,12 @@
     "LoadPriority": 0,
     "Punchline": "I'll write this later - bet I'll forget",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.4.0/MitigationAssistant-1.4.0.zip",
-    "DownloadLinkUpdate": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.4.0/MitigationAssistant-1.4.0.zip",
-    "DownloadLinkTesting": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.4.0/MitigationAssistant-1.4.0.zip",
+    "DownloadLinkInstall": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.5.0/MitigationAssistant-1.5.0.zip",
+    "DownloadLinkUpdate": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.5.0/MitigationAssistant-1.5.0.zip",
+    "DownloadLinkTesting": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.5.0/MitigationAssistant-1.5.0.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796229762,
-    "Changelog": "1.4.0\n\nUpdated UI"
+    "LastUpdate": 1796577439,
+    "Changelog": "1.5.0\n\n- Players > Stats: new Abilities table for every job (uses, prevented, absorbed, healed, overheal, idle time); click a row to see each use\n- Astrologian: Cards section (who got which card, what it did, damage cards in raid buffs), Horoscope and Earthly Star\n- Viper and Reaper: Burst windows (Reawaken / Enshroud inside raid buffs)\n- Healing no longer lists heals that come from attacks\n- Position Timeline: enemy cast bars, map toolbar and legend, editable shape defaults and colors\n- Fixes: totals ignore hits that never landed, death recap order, enemy debuffs from helper hits, tooltips in Player View"
   }
 ]
