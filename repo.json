@@ -3,7 +3,7 @@
     "Author": "Kratos",
     "Name": "MitigationAssistant",
     "InternalName": "MitigationAssistant",
-    "AssemblyVersion": "1.7.0.0",
+    "AssemblyVersion": "1.8.0.0",
     "Description": "Tracks Mitigation usage and analyzes combat data and visualizes it",
     "ApplicableVersion": "any",
     "Tags": [
@@ -20,12 +20,12 @@
     "LoadPriority": 0,
     "Punchline": "I'll write this later - bet I'll forget",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.7.0/MitigationAssistant-1.7.0.zip",
-    "DownloadLinkUpdate": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.7.0/MitigationAssistant-1.7.0.zip",
-    "DownloadLinkTesting": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.7.0/MitigationAssistant-1.7.0.zip",
+    "DownloadLinkInstall": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.8.0/MitigationAssistant-1.8.0.zip",
+    "DownloadLinkUpdate": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.8.0/MitigationAssistant-1.8.0.zip",
+    "DownloadLinkTesting": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.8.0/MitigationAssistant-1.8.0.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1796905248,
-    "Changelog": "1.7.0\n\nMitigation Graph added"
+    "LastUpdate": 1796943766,
+    "Changelog": "1.8.0\n\nDoomtrain fixed"
   }
 ]
