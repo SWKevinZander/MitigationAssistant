@@ -3,7 +3,7 @@
     "Author": "Kratos",
     "Name": "MitigationAssistant",
     "InternalName": "MitigationAssistant",
-    "AssemblyVersion": "1.12.0.0",
+    "AssemblyVersion": "1.13.0.0",
     "Description": "Tracks Mitigation usage and analyzes combat data and visualizes it",
     "ApplicableVersion": "any",
     "Tags": [
@@ -20,12 +20,12 @@
     "LoadPriority": 0,
     "Punchline": "I'll write this later - bet I'll forget",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.12.0/MitigationAssistant-1.12.0.zip",
-    "DownloadLinkUpdate": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.12.0/MitigationAssistant-1.12.0.zip",
-    "DownloadLinkTesting": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.12.0/MitigationAssistant-1.12.0.zip",
+    "DownloadLinkInstall": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.13.0/MitigationAssistant-1.13.0.zip",
+    "DownloadLinkUpdate": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.13.0/MitigationAssistant-1.13.0.zip",
+    "DownloadLinkTesting": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v1.13.0/MitigationAssistant-1.13.0.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1797640691,
-    "Changelog": "1.12.0\n\nFRU fully supported? fixed exas"
+    "LastUpdate": 1797691580,
+    "Changelog": "1.13.0\n\nPosition Timeline visuals cleanup"
   }
 ]
