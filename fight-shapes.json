@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "fights": [
     {
       "duty": 964,
@@ -70,6 +70,7 @@
         {
           "action": 45693,
           "name": "Aetherial Ray",
+          "use": "gameData",
           "coneAngle": 45
         }
       ]
