@@ -1,0 +1,78 @@
+{
+  "revision": 1,
+  "fights": [
+    {
+      "duty": 964,
+      "name": "The Abyssal Fracture",
+      "attacks": [
+        {
+          "action": 35580,
+          "name": "Visceral Whirl",
+          "behind": 0
+        },
+        {
+          "action": 35581,
+          "name": "Visceral Whirl",
+          "behind": 0,
+          "sideOffset": 14
+        },
+        {
+          "action": 35583,
+          "name": "Visceral Whirl",
+          "behind": 0
+        },
+        {
+          "action": 35584,
+          "name": "Visceral Whirl",
+          "behind": 0,
+          "sideOffset": -14
+        }
+      ]
+    },
+    {
+      "duty": 1006,
+      "name": "Futures Rewritten (Ultimate)",
+      "attacks": [
+        {
+          "action": 40290,
+          "name": "Black Halo",
+          "coneAngle": 90
+        }
+      ],
+      "arenaObjects": [
+        {
+          "object": 2011391,
+          "name": "",
+          "hide": true
+        },
+        {
+          "object": 2014199,
+          "name": "",
+          "hide": true
+        }
+      ]
+    },
+    {
+      "duty": 1076,
+      "name": "Hell on Rails",
+      "attacks": [
+        {
+          "action": 45640,
+          "name": "Aetherial Ray",
+          "coneAngle": 45
+        }
+      ]
+    },
+    {
+      "duty": 1077,
+      "name": "Hell on Rails (Extreme)",
+      "attacks": [
+        {
+          "action": 45693,
+          "name": "Aetherial Ray",
+          "coneAngle": 45
+        }
+      ]
+    }
+  ]
+}
