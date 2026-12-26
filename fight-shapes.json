@@ -1,5 +1,5 @@
 {
-  "revision": 2,
+  "revision": 3,
   "fights": [
     {
       "duty": 964,
@@ -36,6 +36,7 @@
         {
           "action": 40290,
           "name": "Black Halo",
+          "use": "vfxGuess",
           "coneAngle": 90
         }
       ],
