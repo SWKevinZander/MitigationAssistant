@@ -1,6 +1,107 @@
 {
-  "revision": 3,
+  "revision": 4,
   "fights": [
+    {
+      "duty": 539,
+      "name": "The Weapon's Refrain (Ultimate)",
+      "attacks": [
+        {
+          "action": 11088,
+          "name": "Downburst",
+          "coneAngle": 130
+        },
+        {
+          "action": 11090,
+          "name": "Eye of the Storm",
+          "shape": "donut",
+          "innerRadius": 12
+        },
+        {
+          "action": 11091,
+          "name": "Slipstream",
+          "coneAngle": 90
+        },
+        {
+          "action": 11094,
+          "name": "Incinerate",
+          "coneAngle": 120
+        },
+        {
+          "action": 11106,
+          "name": "Rock Buster",
+          "coneAngle": 120
+        },
+        {
+          "action": 11107,
+          "name": "Mountain Buster",
+          "coneAngle": 90
+        },
+        {
+          "action": 11110,
+          "name": "Geocrush",
+          "shape": "proximity",
+          "range": 24
+        },
+        {
+          "action": 11517,
+          "name": "Geocrush",
+          "shape": "proximity",
+          "range": 18
+        }
+      ],
+      "mechanics": [
+        {
+          "source": "arena",
+          "when": [],
+          "show": {
+            "id": "wall",
+            "range": 20,
+            "area": "circle",
+            "x": 100,
+            "z": 100
+          },
+          "name": "Outer wall"
+        },
+        {
+          "source": "level",
+          "when": [
+            {
+              "field": "file",
+              "is": "sgvf_w1fz_b1432"
+            },
+            {
+              "field": "state",
+              "is": "1"
+            }
+          ],
+          "show": {
+            "id": "wall",
+            "range": 16,
+            "area": "circle"
+          },
+          "name": "Titan's arena, smaller"
+        },
+        {
+          "source": "level",
+          "when": [
+            {
+              "field": "file",
+              "is": "sgvf_w1fz_b1432"
+            },
+            {
+              "field": "state",
+              "is": "16"
+            }
+          ],
+          "show": {
+            "id": "wall",
+            "range": 12,
+            "area": "circle"
+          },
+          "name": "Titan's arena, smallest"
+        }
+      ]
+    },
     {
       "duty": 964,
       "name": "The Abyssal Fracture",
