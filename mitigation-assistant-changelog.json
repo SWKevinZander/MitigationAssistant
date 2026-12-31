@@ -1,6 +1,24 @@
 {
   "entries": [
     {
+      "version": "2.0.1",
+      "sections": [
+        {
+          "title": "General",
+          "changes": [
+            "Fixed the left half of the window's close button minimizing the window instead of closing it",
+            "Fixed the settings button being cut off on the right"
+          ]
+        },
+        {
+          "title": "Battle",
+          "changes": [
+            "Removed the empty line under phases that start without a mechanic"
+          ]
+        }
+      ]
+    },
+    {
       "version": "2.0.0",
       "sections": [
         {
