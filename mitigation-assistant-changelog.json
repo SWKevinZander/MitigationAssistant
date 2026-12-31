@@ -1,0 +1,32 @@
+{
+  "entries": [
+    {
+      "version": "2.0.0",
+      "sections": [
+        {
+          "title": "General",
+          "changes": [
+            {
+              "text": "Created a Shared UI Library to match the styles of Plugins in this Repository.",
+              "images": [
+                "new-look.png"
+              ]
+            }
+          ]
+        },
+        {
+          "title": "Position Timeline",
+          "changes": [
+            {
+              "text": "Updated the Mp4 Export for the Timeline to have a quick toggle for Animations, default export size has been set to 512px",
+              "images": [
+                "video-export-animations.png"
+              ]
+            },
+            "Compression of Exported Clips has been updated"
+          ]
+        }
+      ]
+    }
+  ]
+}
