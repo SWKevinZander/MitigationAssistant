@@ -7,7 +7,8 @@
           "title": "General",
           "changes": [
             "Fixed the left half of the window's close button minimizing the window instead of closing it",
-            "Fixed the settings button being cut off on the right"
+            "Fixed the settings button being cut off on the right",
+            "Versions you have already seen are now collapsed in the changelog"
           ]
         },
         {
