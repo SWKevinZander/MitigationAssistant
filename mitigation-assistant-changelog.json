@@ -16,6 +16,12 @@
           "changes": [
             "Removed the empty line under phases that start without a mechanic"
           ]
+        },
+        {
+          "title": "Mitigation Graph",
+          "changes": [
+            "added some healing only abilities to the Mitigation Graph"
+          ]
         }
       ]
     },
