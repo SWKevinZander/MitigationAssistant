@@ -3,7 +3,7 @@
     "Author": "Kratos",
     "Name": "MitigationAssistant",
     "InternalName": "MitigationAssistant",
-    "AssemblyVersion": "2.0.0.0",
+    "AssemblyVersion": "2.0.1.0",
     "Description": "Tracks Mitigation usage and analyzes combat data and visualizes it",
     "ApplicableVersion": "any",
     "Tags": [
@@ -20,12 +20,12 @@
     "LoadPriority": 0,
     "Punchline": "I'll write this later - bet I'll forget",
     "AcceptsFeedback": false,
-    "DownloadLinkInstall": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v2.0.0/MitigationAssistant-2.0.0.zip",
-    "DownloadLinkUpdate": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v2.0.0/MitigationAssistant-2.0.0.zip",
-    "DownloadLinkTesting": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v2.0.0/MitigationAssistant-2.0.0.zip",
+    "DownloadLinkInstall": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v2.0.1/MitigationAssistant-2.0.1.zip",
+    "DownloadLinkUpdate": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v2.0.1/MitigationAssistant-2.0.1.zip",
+    "DownloadLinkTesting": "https://github.com/SWKevinZander/MitigationAssistant/releases/download/v2.0.1/MitigationAssistant-2.0.1.zip",
     "IsHide": false,
     "IsTestingExclusive": false,
-    "LastUpdate": 1798738110,
-    "Changelog": "2.0.0\n\nGeneral\n- Created a Shared UI Library to match the styles of Plugins in this Repository.\n\nPosition Timeline\n- Updated the Mp4 Export for the Timeline to have a quick toggle for Animations, default export size has been set to 512px\n- Compression of Exported Clips has been updated"
+    "LastUpdate": 1798823334,
+    "Changelog": "2.0.1\n\nGeneral\n- Fixed the left half of the window's close button minimizing the window instead of closing it\n- Fixed the settings button being cut off on the right\n- Versions you have already seen are now collapsed in the changelog\n\nBattle\n- Removed the empty line under phases that start without a mechanic\n\nMitigation Graph\n- added some healing only abilities to the Mitigation Graph"
   }
 ]
